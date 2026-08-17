@@ -1,0 +1,204 @@
+# ==============================
+
+# Python
+
+# ==============================
+
+**pycache**/
+*.py[cod]
+*$py.class
+*.so
+
+# Python build files
+
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# ==============================
+
+# Virtual Environments
+
+# ==============================
+
+venv/
+env/
+.env/
+.venv/
+
+# ==============================
+
+# Environment Variables / Secrets
+
+# ==============================
+
+.env
+.env.*
+!.env.example
+
+# API keys and secret files
+
+*.key
+*.pem
+secrets.toml
+
+# ==============================
+
+# Streamlit
+
+# ==============================
+
+.streamlit/secrets.toml
+
+# ==============================
+
+# ChromaDB / Vector Database
+
+# ==============================
+
+vector_db/
+chroma_db/
+.chroma/
+
+# ==============================
+
+# Whisper / Audio Processing
+
+# ==============================
+
+# Temporary audio files
+
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+
+# Video files
+
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+
+# Temporary chunk folders/files
+
+audio_chunks/
+temp/
+tmp/
+*.tmp
+
+# ==============================
+
+# Model / ML Cache
+
+# ==============================
+
+.cache/
+huggingface/
+models/
+
+# Optional large model files
+
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# ==============================
+
+# Jupyter
+
+# ==============================
+
+.ipynb_checkpoints/
+
+# ==============================
+
+# IDEs / Editors
+
+# ==============================
+
+.vscode/
+.idea/
+
+*.code-workspace
+
+# Sublime Text
+
+*.sublime-project
+*.sublime-workspace
+
+# ==============================
+
+# Operating System Files
+
+# ==============================
+
+# Windows
+
+Thumbs.db
+Desktop.ini
+
+# macOS
+
+.DS_Store
+
+# Linux
+
+*~
+
+# ==============================
+
+# Logs
+
+# ==============================
+
+*.log
+logs/
+
+# ==============================
+
+# Testing / Coverage
+
+# ==============================
+
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+
+# ==============================
+
+# Local Application Data
+
+# ==============================
+
+data/
+outputs/
+downloads/
+
+# ==============================
+
+# Project-specific
+
+# ==============================
+
+# Persisted MeetingMind vector database
+
+vector_db/
+
+# Local meeting/audio files
+
+meetings/
+recordings/
+
+# Generated transcripts/reports
+
+transcripts/
+reports/
